@@ -8,7 +8,7 @@ Um assistente inteligente desenvolvido para estaleiros, projetado para automatiz
 - **Integração Nativa com Google Sheets:** Inserção automática dos materiais identificados em uma planilha estruturada e centralizada.
 - **Validação de Estoque Dinâmica:** A planilha possui inteligência (fórmulas) que cruza a solicitação do usuário com o inventário, gerando status automáticos como "Disponível", "Faltante Parcial" ou "Solicitar Compra".
 - **Interface Web:** Um painel moderno que exibe o resultado do processamento da IA e o panorama completo e em tempo real do estoque.
-- **Pronto para a Nuvem:** Configurado com `.gitignore`, variáveis de ambiente e `vercel.json` para ser facilmente implantado como aplicação *Serverless* na Vercel.
+- **Pronto para a Nuvem:** Configurado com `.gitignore`, variáveis de ambiente e `vercel.json` para ser facilmente implantado como aplicação _Serverless_ na Vercel.
 
 ## 🚀 Tecnologias Utilizadas
 
@@ -22,6 +22,7 @@ Um assistente inteligente desenvolvido para estaleiros, projetado para automatiz
 ## 📋 Pré-requisitos
 
 Para rodar este projeto localmente, você precisará:
+
 - [Node.js](https://nodejs.org/) instalado (recomendado v18 ou superior).
 - Uma chave de API gerada no [Google AI Studio (Gemini)](https://aistudio.google.com/app/apikey).
 - Uma **Service Account** (Conta de Serviço) criada no [Google Cloud Console](https://console.cloud.google.com/) com a API do Google Sheets ativada, para gerar o seu arquivo de credenciais.
@@ -37,22 +38,25 @@ SPREADSHEET_ID=id_da_sua_planilha_no_google_sheets
 ```
 
 2. Baixe o arquivo JSON da sua Service Account do Google Cloud e renomeie-o para `credentials.json`, colocando-o também na raiz do projeto.
-> **Aviso de Segurança:** Os arquivos `.env` e `credentials.json` são privados e não devem ser enviados para o seu repositório Git. O arquivo `.gitignore` do projeto já está configurado para protegê-los.
+   > **Aviso de Segurança:** Os arquivos `.env` e `credentials.json` são privados e não devem ser enviados para o seu repositório Git. O arquivo `.gitignore` do projeto já está configurado para protegê-los.
 
 ## 💻 Como Rodar Localmente
 
 1. Clone o repositório:
+
 ```bash
 git clone https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git
 cd NOME_DO_REPOSITORIO
 ```
 
 2. Instale as dependências:
+
 ```bash
 npm install
 ```
 
 3. Inicie o servidor:
+
 ```bash
 npm run dev
 ```
@@ -63,11 +67,11 @@ npm run dev
 
 1. Conecte o repositório do seu GitHub à sua conta da [Vercel](https://vercel.com/new).
 2. Durante a etapa de configuração de importação, acesse a seção **Environment Variables** e adicione as variáveis:
-   - `GEMINI_API_KEY`: *Sua chave da API*
-   - `SPREADSHEET_ID`: *ID da Planilha*
-   - `GOOGLE_CREDENTIALS`: *Cole o conteúdo completo em texto do seu arquivo `credentials.json` aqui*
+   - `GEMINI_API_KEY`: _Sua chave da API_
+   - `SPREADSHEET_ID`: _ID da Planilha_
+   - `GOOGLE_CREDENTIALS`: _Cole o conteúdo completo em texto do seu arquivo `credentials.json` aqui_
 3. Clique em **Deploy**. A Vercel utilizará o arquivo `vercel.json` para configurar corretamente as rotas do seu back-end e front-end automaticamente.
 
 ## 🤝 Sobre
 
-Desenvolvido como solução técnica para o **Desafio 1 (Estaleiro)** da Kodie Academy.
+Desenvolvido como solução técnica para o **Desafio 1 (Estaleiro)** da Kodie Academy por Arthur Dadalto de Carli.
